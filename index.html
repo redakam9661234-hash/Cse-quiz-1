@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>التقييم الذاتي: أساسيات الأمن السيبراني</title>
+<meta name="claude:search" content="اختبار تفاعلي بالعربية والإنجليزية عن أساسيات الأمن السيبراني، الفصل الأول. يحتوي على أسئلة اختيار من متعدد وصح أو خطأ وأسئلة مراجعة مع حلول، ويعرض النتيجة فورًا. يشبه تطبيقات الاختبارات التعليمية.">
+<style>
+:root{--bg:#f3f6fd;--card:#fff;--tx:#1b2440;--mut:#5d6785;--pri:#4f46e5;--pri2:#06b6d4;--ok:#16a34a;--okb:#dcfce7;--no:#dc2626;--nob:#fee2e2;--bd:#dde3f3;--sh:0 4px 16px rgba(40,50,120,.08)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1426;--card:#1a2140;--tx:#e8ecff;--mut:#9aa6cf;--bd:#2c3562;--okb:#12391f;--nob:#45171a;--sh:none}}
+:root[data-theme="dark"]{--bg:#0f1426;--card:#1a2140;--tx:#e8ecff;--mut:#9aa6cf;--bd:#2c3562;--okb:#12391f;--nob:#45171a;--sh:none}
+*{box-sizing:border-box}
+:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:Tahoma,"Segoe UI","Noto Naskh Arabic",Arial,sans-serif;line-height:1.7}
+header{background:linear-gradient(135deg,var(--pri),var(--pri2));color:#fff;padding:28px 18px 56px;text-align:center}
+header h1{margin:0 0 6px;font-size:1.5rem}
+header p{margin:0;opacity:.92;font-size:.95rem}
+.wrap{max-width:760px;margin:-34px auto 40px;padding:0 14px}
+.bar{background:var(--card);border-radius:16px;box-shadow:var(--sh);padding:12px 14px;border:1px solid var(--bd)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap}
+.tab{flex:1;min-width:110px;border:0;border-radius:12px;padding:10px 8px;font:inherit;font-weight:700;background:var(--bg);color:var(--mut);cursor:pointer}
+.tab.on{background:var(--pri);color:#fff}
+.prog{height:8px;background:var(--bd);border-radius:8px;margin-top:12px;overflow:hidden}
+.prog i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--ok),var(--pri2));transition:width .4s}
+.score{display:flex;justify-content:space-between;font-size:.85rem;color:var(--mut);margin-top:6px}
+.q{background:var(--card);border:1px solid var(--bd);border-radius:16px;box-shadow:var(--sh);padding:16px;margin-top:14px;border-inline-start:6px solid var(--pri)}
+.q.done-ok{border-inline-start-color:var(--ok)}.q.done-no{border-inline-start-color:var(--no)}
+.qn{display:inline-block;background:var(--pri);color:#fff;border-radius:10px;padding:0 10px;font-weight:700;font-size:.85rem;margin-bottom:6px}
+.qt{font-weight:700;margin:0 0 10px}
+.en{direction:ltr;unicode-bidi:isolate;display:inline-block;color:var(--mut);font-size:.88em}
+.opt{display:flex;width:100%;gap:10px;align-items:center;text-align:start;margin:7px 0;padding:11px 12px;border:2px solid var(--bd);border-radius:12px;background:var(--card);color:var(--tx);font:inherit;cursor:pointer;transition:.15s}
+.opt:hover:not(:disabled){border-color:var(--pri);transform:translateX(-3px)}
+.opt b{background:var(--bg);border-radius:8px;min-width:28px;text-align:center;color:var(--pri)}
+.opt.ok{background:var(--okb);border-color:var(--ok)}.opt.no{background:var(--nob);border-color:var(--no)}
+.opt:disabled{cursor:default}
+.tf{display:flex;gap:10px}.tf .opt{justify-content:center;font-weight:700;font-size:1.05rem}
+.en2{display:block;direction:ltr;text-align:left;unicode-bidi:isolate;color:var(--mut);font-weight:400;font-size:.92em;margin-bottom:2px}
+.qt .en2{color:var(--pri)}
+.exp{display:none;margin-top:10px;padding:10px 12px;border-radius:12px;background:var(--bg);font-size:.92rem}
+.exp.s{display:block}
+.exp strong{display:block;margin-bottom:2px}
+.rev .part{margin:8px 0;padding-inline-start:10px;border-inline-start:3px solid var(--pri2)}
+.btn{border:0;border-radius:12px;padding:10px 16px;font:inherit;font-weight:700;background:var(--pri2);color:#fff;cursor:pointer;margin-top:8px}
+.btn.alt{background:var(--pri)}
+.ans{display:none;margin-top:10px;background:var(--okb);border-radius:12px;padding:10px 12px;font-size:.93rem}
+.ans.s{display:block}
+.res{display:none;text-align:center;margin-top:16px;padding:22px;border-radius:16px;color:#fff;background:linear-gradient(135deg,var(--ok),var(--pri2))}
+.res.s{display:block}.res h2{margin:0;font-size:2rem}
+footer{text-align:center;color:var(--mut);font-size:.8rem;padding:0 14px 24px}
+</style>
+</head>
+<body>
+<header>
+<h1>🛡️ التقييم الذاتي: الفصل الأول</h1>
+<p>أساسيات الأمن السيبراني · Foundations of Cybersecurity</p>
+</header>
+<div class="wrap">
+<div class="bar">
+<div class="tabs" id="tabs"></div>
+<div class="prog"><i id="pb"></i></div>
+<div class="score"><span id="sc">النتيجة: 0</span><span id="pr">0 / 0</span></div>
+</div>
+<div id="main"></div>
+<div class="res" id="res"></div>
+</div>
+<footer>أجب أولًا دون الرجوع إلى الفصل، ثم تحقق من إجابتك · حظًا موفقًا ✨</footer>
+<script>
+var E=function(t){return '<span class="en">'+t+'</span>'};
+var B=function(en,ar){return '<span class="en2">'+en+'</span>'+ar};
+var O=function(en,ar){return E(en)+' · '+ar};
+var MCQ=[
+[B("A lecturer's laptop is stolen. Its disk is fully encrypted and all files are backed up to the cloud. Apart from the hardware itself, which security goal is seriously harmed?","سُرق حاسوب محاضر؛ قرصه مشفّر بالكامل وملفاته لها نسخ احتياطية سحابية. بصرف النظر عن الجهاز، أي هدف أمني يتضرر بشكل جسيم؟"),[O("Confidentiality","السرية"),O("Integrity","السلامة"),O("Availability","التوافر"),O("None","لا شيء")],3,B("Encryption protects confidentiality and the cloud backups preserve availability and integrity, so only the hardware is lost.","التشفير يحمي السرية، والنسخ السحابية تحفظ التوافر والسلامة، فلا يُفقد سوى الجهاز.")],
+[B("A student changes the amount on an online transfer form from 50 000 to 5 000 000 IQD before it reaches the bank. Which goal is violated?","غيّر طالب مبلغ حوالة من 50 000 إلى 5 000 000 دينار قبل وصولها للمصرف. أي هدف يُنتهك؟"),[O("Integrity","السلامة"),O("Confidentiality","السرية"),O("Availability","التوافر"),O("Non-repudiation","عدم الإنكار")],0,B("Altering data before it reaches its destination violates integrity.","تغيير البيانات قبل وصولها إلى وجهتها انتهاك للسلامة.")],
+[B("Which of the following is a vulnerability rather than a threat?","أي مما يلي ثغرة وليس تهديدًا؟"),[O("Ransomware group","مجموعة فدية"),O("Password reuse","إعادة استخدام كلمة المرور"),O("Server-room flood","فيضان غرفة الخوادم"),O("Competitor espionage","تجسس منافس")],1,B("Password reuse is a weakness that can be exploited; the others are potential causes of harm (threats).","إعادة استخدام كلمة المرور نقطة ضعف يمكن استغلالها؛ والبقية تهديدات.")],
+[B("Risk A: likelihood 4, impact 2. Risk B: likelihood 2, impact 5 (scale 1–5). Using R = L × I, which should be treated first?","الخطر A احتماله 4 وأثره 2؛ والخطر B احتماله 2 وأثره 5 (مقياس 1–5). باستخدام R = L × I أيهما يُعالج أولًا؟"),[O("Risk A","الخطر A"),O("Both equally","كلاهما بالتساوي"),O("Risk B","الخطر B"),O("Neither","لا أحد منهما")],2,B("R(A) = 4 × 2 = 8; R(B) = 2 × 5 = 10. Risk B has the higher score.","درجة الخطر B أعلى: 10 مقابل 8.")],
+[B("A server is worth $40 000, EF = 0.5 and ARO = 0.25. What is the ALE?","قيمة خادم 40 000 دولار، EF = 0.5 و ARO = 0.25. ما قيمة ALE؟"),["$10 000","$20 000","$2 500","$5 000"],3,B("SLE = 40 000 × 0.5 = $20 000; ALE = 20 000 × 0.25 = $5 000.","SLE = 40 000 × 0.5 = 20 000 دولار، ثم ALE = 20 000 × 0.25 = 5 000 دولار.")],
+[B("An organization buys cyber-insurance to cover ransomware losses. Which risk-treatment option is this?","اشترت مؤسسة تأمينًا سيبرانيًا لتغطية خسائر الفدية. أي خيار معالجة للخطر هذا؟"),[O("Avoid","التجنّب"),O("Accept","القبول"),O("Transfer","النقل"),O("Mitigate","التخفيف")],2,B("Insurance shifts the financial loss to a third party: risk transfer.","التأمين ينقل الخسارة المالية إلى طرف ثالث، وهذا نقل الخطر.")],
+[B("In STRIDE, a student who obtains administrator rights on the e-learning portal is an example of:","في STRIDE، حصول طالب على صلاحيات المسؤول في بوابة التعلّم الإلكتروني مثال على:"),[O("Privilege elevation","رفع الصلاحيات"),O("Spoofing","انتحال الهوية"),O("Tampering","العبث بالبيانات"),O("Repudiation","الإنكار")],0,B("Gaining rights beyond those granted is elevation of privilege (violates authorization).","الحصول على صلاحيات أكبر من الممنوحة هو رفع الصلاحيات (ينتهك التفويض).")],
+[B("“All remote access must use multi-factor authentication” is best described as a:","عبارة «يجب أن يستخدم كل وصول عن بُعد المصادقة متعددة العوامل» توصف بأنها:"),[O("Procedure","إجراء"),O("Policy","سياسة"),O("Guideline","إرشاد"),O("Standard","معيار")],1,B("A short statement of management intent is a policy.","العبارة القصيرة التي تبيّن نيّة الإدارة هي سياسة.")],
+[B("Which of these controls is detective rather than preventive?","أي من هذه الضوابط كاشف وليس وقائيًا؟"),[O("Firewall rule","قاعدة جدار الحماية"),O("Disk encryption","تشفير القرص"),O("Intrusion detection","كشف التسلل"),O("Locked door","باب مقفل")],2,B("An intrusion detection system discovers incidents; the others stop them from happening.","نظام كشف التسلل يكتشف الحوادث؛ أما البقية فتمنع وقوعها.")],
+[B("A building protected by a fence, a locked door, an alarm and a safe illustrates which principle?","مبنى محمي بسياج وباب مقفل وجهاز إنذار وخزنة يوضح أي مبدأ؟"),[O("Least privilege","أقل الامتيازات"),O("Separation of duties","فصل المهام"),O("Fail-safe defaults","الإعدادات الافتراضية الآمنة"),O("Defense-in-depth","الدفاع المتعمّق")],3,B("Several independent layers of control, so one failure does not expose the asset.","عدة طبقات ضبط مستقلة بحيث لا يكشف فشل واحد الأصل.")]
+];
+var TF=[
+[B("Confidentiality, integrity and availability are the three goals of the CIA triad.","السرية والسلامة والتوافر هي الأهداف الثلاثة لمثلث CIA."),1,B("True — exactly the three goals of the CIA triad.","صحيحة — هذه هي الأهداف الثلاثة لمثلث CIA.")],
+[B("A risk can exist even when no vulnerability exists.","يمكن أن يوجد خطر حتى لو لم توجد ثغرة."),0,B("False — risk needs a threat that can exploit a vulnerability in a valuable asset.","خاطئة — الخطر يحتاج تهديدًا يستغل ثغرة في أصل ذي قيمة؛ وبلا ثغرة لا يوجد ما يُستغل.")],
+[B("A single incident can affect confidentiality, integrity and availability at the same time.","يمكن أن تؤثر حادثة واحدة في السرية والسلامة والتوافر في الوقت نفسه."),1,B("True — e.g. ransomware that copies and encrypts files.","صحيحة — مثل الفدية التي تنسخ الملفات وتشفّرها.")],
+[B("Non-repudiation is usually provided by digital signatures.","يُوفَّر عدم الإنكار عادةً بالتواقيع الرقمية."),1,B("True — as stated in section 1.3.","صحيحة — كما ورد في القسم 1.3.")],
+[B("Accepting a risk means ignoring it without documentation.","قبول الخطر يعني تجاهله دون توثيق."),0,B("False — risk is accepted with documented approval.","خاطئة — يُقبل الخطر بموافقة موثّقة.")],
+[B("Insiders are not considered threat actors because they are trusted employees.","لا يُعدّ الموظفون الداخليون جهات تهديد لأنهم موثوقون."),0,B("False — careless or malicious insiders are listed among threat actors.","خاطئة — الموظفون الداخليون المهملون أو الخبثاء ضمن جهات التهديد.")],
+[B("MITRE ATT&amp;CK organizes attacker behavior into tactics and techniques.","ينظّم MITRE ATT&amp;CK سلوك المهاجمين في تكتيكات وتقنيات."),1,B("True — tactics are goals; techniques are methods.","صحيحة — التكتيكات هي الأهداف، والتقنيات هي الأساليب.")],
+[B("Threat modeling is most valuable after a system has been deployed.","نمذجة التهديدات أكثر قيمة بعد نشر النظام."),0,B("False — most valuable during design, when changes are cheap.","خاطئة — تكون أكثر قيمة أثناء التصميم حين تكون التغييرات رخيصة.")],
+[B("Guidelines in a security documentation hierarchy are mandatory.","الإرشادات في التسلسل الهرمي لوثائق الأمن إلزامية."),0,B("False — guidelines are recommended; standards are mandatory.","خاطئة — الإرشادات موصى بها؛ أما المعايير فهي الإلزامية.")],
+[B("In February 2026 a ransomware attack forced the University of Mississippi Medical Center to close most of its clinics.","في فبراير 2026 أجبر هجوم فدية المركز الطبي لجامعة ميسيسيبي على إغلاق معظم عياداته."),1,B("True — as described in the case study.","صحيحة — كما وُصف في دراسة الحالة.")]
+];
+var REV=[
+{t:B("Q1. Ransomware on a student's laptop copies the student's files to the attacker before encrypting them.","س1: برنامج فدية على حاسوب طالب ينسخ ملفاته إلى المهاجم قبل تشفيرها."),
+p:[B("(a) Define the CIA triad.","(أ) عرّف مثلث CIA."),B("(b) Explain how this attack violates each of the three properties.","(ب) اشرح كيف ينتهك الهجوم كل خاصية من الثلاث."),B("(c) State one control that would reduce the impact on availability.","(ج) اذكر ضابطًا واحدًا يقلل الأثر على التوافر.")],
+a:[B("<b>(a)</b> Confidentiality: information disclosed only to authorized parties. Integrity: data accurate and not changed without authorization. Availability: usable when needed.","<b>(أ)</b> السرية: لا تُكشف المعلومات إلا للمخوّلين. السلامة: البيانات دقيقة ولا تتغير دون تفويض. التوافر: قابلة للاستخدام عند الحاجة."),B("<b>(b)</b> Availability: encrypted files cannot be opened. Confidentiality: copied files can be read by unauthorized people. Integrity: attacker changed the files, so recovered files cannot be trusted without checking.","<b>(ب)</b> التوافر: الملفات المشفّرة لا تُفتح. السرية: الملفات المنسوخة يقرؤها غير المخوّلين. السلامة: المهاجم غيّر الملفات فلا يوثق بها دون فحص."),B("<b>(c)</b> A tested offline backup from which files can be restored.","<b>(ج)</b> نسخة احتياطية غير متصلة بالشبكة ومُختبَرة للاستعادة.")]},
+{t:B("Q2. An e-mail server is worth $30 000. A breach would destroy 25% of its value, and one breach is expected every four years.","س2: قيمة خادم بريد 30 000 دولار. الاختراق يدمّر 25٪ من قيمته، ويُتوقع اختراق كل 4 سنوات."),
+p:[B("(a) Calculate SLE and ALE.","(أ) احسب SLE و ALE."),B("(b) A control costing $1 000 per year would halve the ARO. Is it financially justified? (show working)","(ب) ضابط كلفته 1 000 دولار سنويًا يخفض ARO للنصف. هل هو مبرَّر ماليًا؟ (أظهر الحل)"),B("(c) Which risk-treatment option applies if the organization buys cyber-insurance instead?","(ج) ما خيار المعالجة إذا اشترت المؤسسة تأمينًا سيبرانيًا بدلًا من ذلك؟")],
+a:[B("<b>(a)</b> SLE = 30 000 × 0.25 = <b>$7 500</b>. ARO = 1/4 = 0.25, so ALE = 7 500 × 0.25 = <b>$1 875</b> per year.","<b>(أ)</b> SLE = 7 500 دولار، و ARO = 0.25، إذن ALE = 1 875 دولارًا سنويًا."),B("<b>(b)</b> New ALE = 7 500 × 0.125 = $937.50. Benefit = 1 875 − 937.50 − 1 000 = <b>−$62.50</b>. It costs more than it saves: not justified financially.","<b>(ب)</b> ALE الجديدة = 937.50 دولارًا. المنفعة = 1 875 − 937.50 − 1 000 = <b>−62.50 دولارًا</b>. يكلّف أكثر مما يوفّر: غير مبرَّر ماليًا."),B("<b>(c)</b> Risk transfer.","<b>(ج)</b> نقل الخطر.")]},
+{t:B("Q3. The university is designing a new online course-registration portal.","س3: تصمّم الجامعة بوابة جديدة للتسجيل الإلكتروني في المقررات."),
+p:[B("(a) State what each letter of STRIDE stands for.","(أ) اذكر ما يرمز إليه كل حرف من STRIDE."),B("(b) Identify two threats, the property each violates, and one control for each.","(ب) حدّد تهديدين والخاصية التي ينتهكها كل منهما وضابطًا لكل منهما."),B("(c) Why is threat modeling most valuable during design?","(ج) لماذا تكون نمذجة التهديدات أكثر قيمة أثناء التصميم؟")],
+a:[B("<b>(a)</b> Spoofing, Tampering, Repudiation, Information disclosure, Denial of service, Elevation of privilege.","<b>(أ)</b> انتحال الهوية، العبث بالبيانات، الإنكار، إفشاء المعلومات، حجب الخدمة، رفع الصلاحيات."),B("<b>(b)</b> Spoofing with a stolen password → authentication → MFA. Information disclosure by changing a number in the URL → confidentiality → authorization check on every request. Denial of service by bot traffic → availability → rate limiting.","<b>(ب)</b> انتحال بكلمة مرور مسروقة ← المصادقة ← MFA. إفشاء معلومات بتغيير رقم في URL ← السرية ← فحص التفويض عند كل طلب. حجب خدمة بحركة روبوتات ← التوافر ← تحديد معدل الطلبات."),B("<b>(c)</b> Changes are cheapest before the system is built.","<b>(ج)</b> لأن التغييرات تكون أرخص ما تكون قبل بناء النظام.")]}
+];
+var S={0:{d:0,r:0},1:{d:0,r:0}},cur=0,names=["اختيار من متعدد","صح أو خطأ","أسئلة المراجعة"],tot=[10,10,0];
+var tabs=document.getElementById("tabs"),main=document.getElementById("main");
+names.forEach(function(n,i){var b=document.createElement("button");b.className="tab";b.textContent=["🎯 ","✅ ","📝 "][i]+n;b.onclick=function(){show(i)};tabs.appendChild(b)});
+function upd(){
+var all=S[0].d+S[1].d,rt=S[0].r+S[1].r;
+document.getElementById("sc").textContent="النتيجة: "+rt+" من "+all+" إجابة";
+document.getElementById("pr").textContent=all+" / 20";
+document.getElementById("pb").style.width=(all/20*100)+"%";
+var res=document.getElementById("res");
+if(all==20){var p=Math.round(rt/20*100);res.className="res s";res.innerHTML="<h2>"+rt+" / 20 · "+p+"٪</h2><p>"+(p>=90?"ممتاز! 🏆":p>=70?"جيد جدًا 👏":p>=50?"جيد، راجع الأسئلة الخاطئة 📖":"راجع الفصل وحاول مرة أخرى 💪")+"</p><button class='btn alt' onclick='reset()'>🔄 إعادة المحاولة</button>"}else res.className="res"}
+function reset(){S={0:{d:0,r:0},1:{d:0,r:0}};upd();show(cur);window.scrollTo(0,0)}
+function pick(sec,i,j,card){
+var d=sec==0?MCQ[i]:TF[i],ans=sec==0?d[2]:d[1],ok=j==ans;
+S[sec].d++;if(ok)S[sec].r++;
+var bs=card.querySelectorAll(".opt");
+bs.forEach(function(b,k){b.disabled=true;if(k==ans)b.classList.add("ok");else if(k==j)b.classList.add("no")});
+card.classList.add(ok?"done-ok":"done-no");
+var ex=card.querySelector(".exp");
+ex.innerHTML="<strong>"+(ok?"✅ إجابة صحيحة!":"❌ إجابة خاطئة")+"</strong>"+d[sec==0?3:2];
+ex.classList.add("s");upd()}
+function show(t){
+cur=t;
+tabs.querySelectorAll(".tab").forEach(function(b,i){b.classList.toggle("on",i==t)});
+main.innerHTML="";
+if(t<2){(t==0?MCQ:TF).forEach(function(d,i){
+var c=document.createElement("div");c.className="q";
+var h='<span class="qn">'+(i+1)+'</span><p class="qt">'+d[0]+'</p>';
+if(t==0)d[1].forEach(function(o,j){h+='<button class="opt"><b>'+"أبجد"[j]+'</b><span>'+o+'</span></button>'});
+else h+='<div class="tf"><button class="opt">✔️ صح <span class="en">T</span></button><button class="opt">✖️ خطأ <span class="en">F</span></button></div>';
+h+='<div class="exp"></div>';c.innerHTML=h;
+c.querySelectorAll(".opt").forEach(function(b,j){b.onclick=function(){pick(t,i,j,c)}});
+main.appendChild(c)})}
+else{REV.forEach(function(r,i){
+var c=document.createElement("div");c.className="q rev";
+var h='<p class="qt">'+r.t+'</p>';
+r.p.forEach(function(x){h+='<div class="part">'+x+'</div>'});
+h+='<button class="btn">👁️ أظهر الإجابة</button><div class="ans">'+r.a.map(function(x){return '<p>'+x+'</p>'}).join("")+'</div>';
+c.innerHTML=h;
+var bt=c.querySelector(".btn"),an=c.querySelector(".ans");
+bt.onclick=function(){an.classList.toggle("s");bt.textContent=an.classList.contains("s")?"🙈 أخفِ الإجابة":"👁️ أظهر الإجابة"};
+main.appendChild(c)})}
+upd()}
+show(0);
+</script>
+</body>
+</html>
